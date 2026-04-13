@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Register</title>
+<link rel="stylesheet" href="register.css">   
+</head>
+<body>    
+<header>
+<h1>TSION MOTORCYCLE SHOP</h1>
+<nav>
+<a href="index.html">Home</a>  
+<a href="about.html">About us</a>   
+<a href="gallery.html">Gallery</a> 
+<a href="service.html">Service</a> 
+<a href="contact.html">Contact me</a>  
+</nav>    
+</header>
+<h2>Register</h2>
+<form class="formall">
+
+<div class="form">    
+<label>Name</label>
+<input type="text">
+</div>
+
+<div class="form">
+<label>Email</label>
+<input type="text">
+</div>
+
+<div class="form">
+<label>password</label>
+<input type="password">
+</div>
+
+<div class="form">
+<label>Phone</label>
+<input type="tel">
+</div>
+</form>
+
+<center>
+<form action="index.html">
+<button class="butt" onclick="showmessage()">sumbit</button>
+<p id="msg"></p>
+</form>
+</center>   
+
+<script>
+function openpage(){
+window.location.href="index.html" 
+} 
+function showmessage(){
+document.getElementById("msg").innerText="submitted successfully!"; 
+}
+</script>
+ 
+
+
+<footer class="allfooter">
+<h3 class="h3">Tsion motorcycle Shop</h3>
+ <p class="para">Quality bikes,expert service, and trusted support for every rider's journesy</p>
+<h4>Contact </h4>
+
+<div class="allcontact">
+<div class="ph">
+<p>Phone</p>
+<p>📞+251932930317<br><br>
+📞+251974003580</p>
+</div> 
+
+<div class="em">
+<p>Email</p>
+<p>📧 tsion@shope.com</p>
+</div>
+
+<div class="add">
+<p>Address</p> 
+<p>Addiss abeba, Ethiopia </p>  
+</div>
+</div>
+<p class="p6">@2026 Tsion motorcycle Shop Website|All Rights Reserved</p>    
+</footer>
+
+</body>
+
+</html>
